@@ -1,0 +1,423 @@
+#root {
+  min-height: 100vh;
+}
+
+.portal {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 12% 0%, rgba(221, 232, 255, 0.62), transparent 34rem),
+    #f5f7fb;
+}
+
+.topbar {
+  border-bottom: 1px solid #e8ecf3;
+  background: rgba(255, 255, 255, 0.88);
+}
+
+.topbar-inner,
+.portal-main,
+.portal-footer {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.topbar-inner {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: #172033;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+}
+
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: #315ee8;
+  color: white;
+  font-size: 16px;
+  letter-spacing: 0;
+}
+
+.topbar-note,
+.portal-footer {
+  color: #737e92;
+  font-size: 13px;
+}
+
+.portal-main {
+  padding: 58px 0 64px;
+}
+
+.page-intro {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 34px;
+}
+
+.eyebrow,
+.form-kicker {
+  margin: 0 0 11px;
+  color: #526ee0;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+.page-intro h1 {
+  margin: 0;
+  color: #172033;
+  font-size: clamp(30px, 4vw, 42px);
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+}
+
+.page-description {
+  margin: 12px 0 0;
+  color: #737e92;
+  font-size: 15px;
+}
+
+.total-badge {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 14px;
+  border: 1px solid #e7ebf3;
+  border-radius: 12px;
+  background: white;
+  color: #737e92;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.total-number {
+  color: #172033;
+  font-size: 19px;
+  font-weight: 750;
+}
+
+.portal-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 350px;
+  align-items: start;
+  gap: 24px;
+}
+
+.directory,
+.student-form {
+  border: 1px solid #e7ebf3;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 12px 34px rgba(32, 49, 90, 0.045);
+}
+
+.directory {
+  min-height: 310px;
+  padding: 25px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.section-heading .eyebrow {
+  margin-bottom: 6px;
+}
+
+.section-heading h2,
+.student-form h2 {
+  margin: 0;
+  color: #172033;
+  font-size: 20px;
+  letter-spacing: -0.025em;
+}
+
+.record-count {
+  color: #737e92;
+  font-size: 12px;
+}
+
+.student-list {
+  display: grid;
+  gap: 12px;
+  padding-top: 18px;
+}
+
+.student-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px;
+  border: 1px solid #edf0f5;
+  border-radius: 13px;
+}
+
+.student-avatar {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #eaf0ff;
+  color: #315ee8;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.student-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.student-info h3 {
+  margin: 0 0 4px;
+  font-size: 14px;
+}
+
+.student-email {
+  color: #737e92;
+  font-size: 12px;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.student-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 9px;
+}
+
+.meta-tag {
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #f2f4f8;
+  color: #5d687c;
+  font-size: 10px;
+}
+
+.student-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.icon-button,
+.primary-button,
+.secondary-button {
+  width: auto;
+  padding: 8px 11px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.icon-button {
+  border: 1px solid #e7ebf3;
+  background: white;
+  color: #4a5870;
+}
+
+.icon-button:hover,
+.secondary-button:hover {
+  background: #f5f7fb;
+}
+
+.icon-button.delete {
+  color: #c14354;
+}
+
+.empty-state {
+  display: grid;
+  justify-items: center;
+  padding: 48px 16px 30px;
+  text-align: center;
+}
+
+.empty-mark {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  background: #eef2ff;
+  color: #315ee8;
+  font-size: 24px;
+}
+
+.empty-state h3 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.empty-state p {
+  margin: 7px 0 0;
+  color: #737e92;
+  font-size: 12px;
+}
+
+.student-form {
+  padding: 25px;
+}
+
+.form-kicker {
+  margin-bottom: 8px;
+}
+
+.form-intro {
+  margin: 8px 0 22px;
+  color: #737e92;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.form-fields {
+  display: grid;
+  gap: 15px;
+}
+
+.form-field {
+  display: grid;
+  gap: 7px;
+  color: #46536a;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.form-field input,
+.form-field select {
+  width: 100%;
+  min-height: 42px;
+  margin: 0;
+  padding: 0 11px;
+  border: 1px solid #dfe4ed;
+  border-radius: 9px;
+  outline: none;
+  background: white;
+  color: #172033;
+  font: inherit;
+  font-weight: 400;
+}
+
+.form-field input:focus,
+.form-field select:focus {
+  border-color: #6684f0;
+  box-shadow: 0 0 0 3px rgba(49, 94, 232, 0.12);
+}
+
+.form-field input::placeholder {
+  color: #a0a8b6;
+}
+
+.form-actions {
+  display: flex;
+  gap: 9px;
+  margin-top: 22px;
+}
+
+.primary-button {
+  flex: 1;
+  background: #315ee8;
+  color: white;
+}
+
+.primary-button:hover {
+  background: #244bc5;
+}
+
+.secondary-button {
+  border: 1px solid #e7ebf3;
+  background: white;
+  color: #4a5870;
+}
+
+.portal-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 0 28px;
+  border-top: 1px solid #e8ecf3;
+  font-size: 11px;
+}
+
+.portal-footer span:first-child {
+  font-weight: 750;
+  letter-spacing: 0.1em;
+}
+
+@media (max-width: 800px) {
+  .portal-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .form-column {
+    grid-row: 1;
+  }
+}
+
+@media (max-width: 560px) {
+  .topbar-inner,
+  .portal-main,
+  .portal-footer {
+    width: min(100% - 32px, 1120px);
+  }
+
+  .portal-main {
+    padding-top: 38px;
+  }
+
+  .page-intro {
+    align-items: flex-start;
+  }
+
+  .total-badge {
+    padding: 8px 10px;
+  }
+
+  .topbar-note {
+    font-size: 11px;
+    text-align: right;
+  }
+
+  .directory,
+  .student-form {
+    padding: 19px;
+  }
+
+  .student-card {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .student-actions {
+    width: 100%;
+    padding-left: 56px;
+  }
+
+  .portal-footer {
+    flex-direction: column;
+    gap: 7px;
+  }
+}
